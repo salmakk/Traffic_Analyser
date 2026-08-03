@@ -31,8 +31,3 @@ This project was developed for educational purposes to explore Android networkin
 ## ⚠️ Disclaimer
 
 This application is intended **for educational and authorized use only**. It should only be used on networks you own or have permission to analyze.
-
-## 👩‍💻 Author
-
-**Salma El Bekkari**
-Cloud • Cybersecurity • Networking Engineer
